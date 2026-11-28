@@ -46,7 +46,7 @@ router.post("/analyze", upload.single("image"), async (req, res) => {
     }
 
     const formData = new FormData();
-    formData.append("image", req.file.buffer, {
+    formData.append("file", req.file.buffer, {
       filename: req.file.originalname || "image.jpg",
       contentType: req.file.mimetype
     });

@@ -147,7 +147,7 @@ const Home = () => {
               </>
             ) : (
               <>
-                Kishan Mitra
+                Krishi Sahay
                 <span className="gradient-text"> Revolution</span>
               </>
             )}

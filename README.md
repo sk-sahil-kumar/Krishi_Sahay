@@ -1,1 +1,1 @@
-This is Kishan Mitra - a farmer's companion web application.
+This is Krishi Sahay - a farmer's companion web application.

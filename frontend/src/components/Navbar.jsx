@@ -49,7 +49,7 @@ const Navbar = () => {
 
   return (
     <nav className="navbar">
-      <Link to="/" className="logo" onClick={closeMenu}>🌱 Kishan Mitra</Link>
+      <Link to="/" className="logo" onClick={closeMenu}>🌱 Krishi Sahay</Link>
       <button
         type="button"
         className="nav-toggle"

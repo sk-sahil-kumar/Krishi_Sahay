@@ -90,7 +90,7 @@ backend/
 5. **Root Route:**
    ```javascript
    app.get('/', (req, res) => {
-     res.json({ message: 'Kishan Mitra API is running!' });
+     res.json({ message: 'Krishi Sahay API is running!' });
    });
    ```
    - Server status check के लिए

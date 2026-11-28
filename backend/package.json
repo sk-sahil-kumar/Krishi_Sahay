@@ -1,7 +1,7 @@
 {
   "name": "kishan-mitra-backend",
   "version": "1.0.0",
-  "description": "Backend server for Kishan Mitra application",
+  "description": "Backend server for Krishi Sahay application",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
